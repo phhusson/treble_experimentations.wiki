@@ -19,7 +19,7 @@
 
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
-| Camera                    | Doesn't works on Android 12.                                                    |
+| Camera                    | Doesn't work on Android 12.                                                    |
 | Speaker / Mic             | ✓                                                    |
 | Bluetooth                 | Partially working on Android 12 (can't pair new devices **but** you can transfer files to the phone).                                                     |
 | WiFi                      | ✓                                                    |
