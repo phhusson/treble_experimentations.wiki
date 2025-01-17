@@ -14,6 +14,7 @@ This page covered all supported Android devices under Lenovo brand, including Mo
 |[[Lenovo S5 Pro]]|sprout|✓|A|arm64|
 |[[Lenovo Tab K10]]|TB-X6C6|✓|A/B|arm64|
 |[[Lenovo Tab M8]]|TB-8505|✓|A/B|arm64|
+|[Lenovo Tab M8 HD (Wifi-only)](https://github.com/phhusson/treble_experimentations/wiki/Lenovo-Tab-M8-HD-(WiFi%E2%80%90Only))|TB-8705F|✓|A/B|arm64|
 |[[Lenovo Tab M10 FHD]]|TB-X605|✓|A|arm64|
 |[[Lenovo Tab M10 FHD Plus]]|TB-X606|✓|A/B|arm64|
 |[[Lenovo Tab M10 HD]]|TB-X505|✓|A/B|arm64|
