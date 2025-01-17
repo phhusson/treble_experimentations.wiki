@@ -33,6 +33,8 @@ If your GSI size is too large, resizing system may help to flash it.
 | Speaker / Mic             | Working                                                   |
 | Bluetooth                 | Working                                                   |
 | WiFi                      | Working                                                   |
+| SD Card                   | Working                                                   |
+| MTP                       | Working                                                   |
 | Offline Charging          | Working                                                   |
 | SIM / Mobile Data / Voice | Not Supported by the device                               |
 ---
