@@ -28,6 +28,28 @@ The Xiaomi Redmi Note 6 Pro (codenamed _"tulip"_) is a mid-range smartphone from
 | Sensors                 | Fingerprint (FPC/Goodix), IR, gyro, accelerometer, proximity, compass |
 | Shipped Android version | 8.1.0 (MIUI 9)                                                        |
 
+## Unlocking the bootloader
+
+### Requirements
+1. Install platform-tools from [here](https://developer.android.com/tools/releases/platform-tools)
+1. Install adb and fastboot drivers
+
+### Steps
+1. Login to your Mi Account
+1. Enable developer options and enable usb debugging (this will come in handy later)
+1. Enter the Mi unlock status sub-menu
+1. Click on "Add account and device" (You may need a sim card inserted to this phone)
+1. After it successfuly adds your account, grab a computer (running windows) and download the miflash unlock [here](https://miuirom.xiaomi.com/rom/u1106245679/6.5.224.28/miflash_unlock-en-6.5.224.28.zip)
+1. After logging into the program reboot your phone into the bootloader via the command "adb reboot bootloader"
+1. Click on the unlock button and unlock anyway
+
+### Troubleshooting
+1. My phone was not detected?
+* Check device management. If there is a device called "android device" with a warning icon on it your drivers are not installed properly. Install them by hand or reinstall them in the mi flash unlock app
+
+1. I got an error in the mi flash unlock app that goes "couldn't unlock try again in XXX hours.", what do I do?
+* You have to wait for the amount of hours it gives you.
+
 ## Hardware support
 
 ### Display
