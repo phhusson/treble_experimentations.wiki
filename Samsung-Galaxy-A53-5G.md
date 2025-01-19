@@ -88,7 +88,6 @@ This procedure should work for any Samsung device and was modified from [woffles
 | Fingerprint                      | Working                                                                                                      |
 | NFC                              | Working                                                                                                      |
 | Offline Charging                 | Working (as of [Evolution X 10.2 Androd 14 release on 18. 1. 2025 ](https://github.com/mytja/treble_evo/releases/tag/20241226))                                                                                                
-|
 | 5G                               | Working (as of [TrebleDroid Android 14 release on 22. 2. 2024](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20240222))                                                                                                  |
 | 120Hz Refresh Rate               | Working                                                                                                      |
 | USB-C headphones and sound cards | Working with mitigations (Settings -> Phh Treble Settings -> Samsung features -> Use alternate audio policy) |
