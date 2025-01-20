@@ -14,12 +14,6 @@
 | Charging | WORKING ✅ |
 | USB / USB OTG | WORKING ✅ / WORKING ✅ |
 
-##### Terms used:
-
-Patched recovery - Patched recovery made with the stock recovery patcher.
-
-Custom recovery - TWRP, OFOX etc...
-
 ## Tools, custom recoveries, kernels & other
 
 - [TeamWin Recovery Project (Unofficial)](https://github.com/physwizz/a037-a03s-TWRP-11-dt)
