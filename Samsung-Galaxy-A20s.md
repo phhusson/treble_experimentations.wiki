@@ -106,3 +106,10 @@ This device booted properly on Android 14 TrebleDroid GSI
 | Other feature             | To be tested                                              |
 
 GSI tested: [android_14.0.0_r27 ci-20240226 TrebleDroid](https://github.com/TrebleDroid/treble_experimentations/releases/download/ci-20240226/system-td-arm64-ab-vndklite-vanilla.img.xz)
+
+----
+
+## Android 15
+Unfortunately, not booting in Android 15 TrebleDroid GSI, this may get fixed in later updates of TD GSIs, but that's what I tested.
+
+GSI tested: [android_15.0.0_r5 ci-20241218](https://github.com/TrebleDroid/treble_experimentations/releases/tag/ci-20241218)
