@@ -25,7 +25,7 @@ cd a20s_gsi
 
 * Copy your GSI file into that folder, you may just use the graphical file manager to simplify that process, and rename it `gsi.img`
 
-* Copy the empty vbmeta image file `avbnull.img` file into the same folder as above.
+* Copy the empty vbmeta image file `avbnull.img` file into the same folder as above (you may download this file from [here](https://drive.google.com/file/d/16xBFnIqcYZd8N0zqdhIk8kd_Bi-Lbxw6/view?usp=sharing) if you don't have it)
 
 * Fully power down your phone (long press power button and tap "power off" twice, then wait for screen to be fully dim and for the device to viberate).
 
