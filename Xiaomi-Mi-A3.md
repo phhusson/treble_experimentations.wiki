@@ -6,17 +6,17 @@ GSI's not tested maybe or you should fill it in
 ***
 # **GSI Installation :-**
 
-_**DO NOT JUST COPY & PASTE COMMANDS , SHOULD HAVE KNOWLEDGE PRIOR TO FIDDLING WITH DEVICE.**_
+_**DO NOT JUST COPY & PASTE COMMANDS, SHOULD HAVE KNOWLEDGE PRIOR TO FIDDLING WITH DEVICE.**_
 
 1. adb reboot to bootloader
-2. fastboot devices
-3. fastbooot getvar current-slot (CHECK FOR ACTIVE SLOT)
-4. fastboot --disable-verification --disable-verity flash vbmeta vbmeta.img (USE VBMETA.img FROM STOCK ROM OF MI A3)
-5. fastboot erase system
-6. fastboot flash system name-of-gsi.img
-7. (WHILE HOLDING VOLUME+ KEY) fastboot reboot
-8. In stock recovery , you should see NO COMMAND.
-   Now , while holding POWER key press VOLUME+ key and you should see Recovery commands > Choose Wipe data/Factory reset > Reboot to system.
+2. `fastboot devices`
+3. `fastbooot getvar current-slot` (CHECK FOR ACTIVE SLOT)
+4. `fastboot --disable-verification --disable-verity flash vbmeta vbmeta.img` (USE VBMETA.img FROM STOCK ROM OF MI A3)
+5. `fastboot erase system`
+6. `fastboot flash system name-of-gsi.img`
+7. (WHILE HOLDING VOLUME+ KEY) `fastboot reboot`
+8. In stock recovery, you should see NO COMMAND.
+   Now, while holding POWER key press VOLUME+ key and you should see Recovery commands > Choose Wipe data/Factory reset > Reboot to system.
 
 **System should BOOT now.**
 ***
