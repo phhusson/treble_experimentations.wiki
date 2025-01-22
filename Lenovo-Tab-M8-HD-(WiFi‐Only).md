@@ -25,7 +25,6 @@ If your GSI size is too large, resizing system may help to flash it.
 
 ## ⚙️ Hardware support
 
-## Hardware support
 
 | Component                 |      Comment                                              |
 |---------------------------|-----------------------------------------------------------|
