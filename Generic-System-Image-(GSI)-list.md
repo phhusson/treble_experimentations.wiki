@@ -4,6 +4,16 @@ Here's a collection of available GSIs, in order to keep it easy to choose what y
 - *If your device uses VNDKLite, only use VNDKLite GSIs. To verify what image is right for your device, check the "Required Image" section of the [Treble Info](https://github.com/phhusson/treble_experimentations/wiki/Frequently-Asked-Questions-(FAQ)#how-can-i-check-if-my-device-is-treble-enabled) app.*
 - *All images here require a System-as-Root ("A/B") partition style, unless otherwise specified through a column.*
 
+## Official Android 16
+|Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|23 Jan|Google GSI (Beta 1)|Google|[Download GMS](https://dl.google.com/developers/android/baklava/images/gsi/gsi_gms_arm64-exp-BP22.250103.008-12932282-37e0444d.zip) / [Download NO GMS](https://dl.google.com/developers/android/baklava/images/gsi/aosp_arm64-exp-BP22.250103.008-12932282-de042b13.zip) / [Build](https://source.android.com/docs/setup/start/initializing)|[Google](https://android.googlesource.com/platform/manifest)|ARM64 - X86|Jan 2025|
+
+
+
+
+
+
 ## Official Android 15
 |Updated|Image|Maintainer|Links|Sources|Architecture|Security|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
