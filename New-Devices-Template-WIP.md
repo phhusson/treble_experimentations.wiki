@@ -1,11 +1,8 @@
-**This template includes comments which only appear when editing.**
-
-**!!!IF YOU'RE EDITING THIS TEMPLATE TO ADD YOUR DEVICE, CREATE ITS PAGE AND EDIT THERE, OTHERWISE YOU'LL DELETE THE TEMPLATE ITSELF!!!**
 
 ***
 
-# 📱 Device Name - Codename
-<!-- e.g. Google Pixel 6a - bluejay -->
+# 📱 Tecno Camon 20 - Tecno CK6n
+<!-- e!-- e.g. Google Pixel 6a - bluejay.g. Google Pixel 6a - bluejay -->
 
 Quick Summary...
 
@@ -14,7 +11,7 @@ Important device info most people should know.
 
 Device Info (arch, VNDK support):
 
-**System-as-root | VNDK Lite | ARM64**
+**System-as-root | VNDK   | ARM64**
 
 Hardware status summary or important caveats:
 
@@ -27,10 +24,18 @@ If someone maintains presets for your device, you can tell people how to apply t
 
 ## 📃 Steps to install
 
-* Step 1
-* Step 2
-* Step 3
-
+* Step 1 adb reboot bootloader
+* Step 2 fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img
+* Step 3 fastboot reboot fastboot
+* Step 4 fastboot delete-logical-partition product_a-cow
+* Step 5 fastboot delete-logical-partition product_a
+* Step 6 fastboot delete-logical-partition system_ext_a
+* Step 7 fastboot erase system_a
+* Step 8 fastboot erase system
+* Step 9 fastboot flash system <gsi-of-choice.img>
+* Step 10 Then navigate to the "Enter Recovery" option using volume keys and go into it using the power button.
+* Step 11 Click on wipe data (don't worry if it seems stuck it is just rewriting the values with zeros) and when it it done reboot!
+* Step 12 ENJOY!!!
 <!-- 
 Most modern devices follow the generic procedure using fastboot.
 
@@ -38,17 +43,19 @@ fastboot flash system system-arm64-aonly-gapps-su.img
 fastboot -w
 fastboot reboot
 
-Include useful info! For example: what to do if the system image is too large.
+Include useful info! For example: try aga.
 -->
 
 ## ⚙️ Hardware support
 
 | Component                 | Status |      Comment                                              |
 |---------------------------|--------|-----------------------------------------------------------|
-| Camera                    | ❌    | <!-- Broken due to... -->                                    |
-| Speaker / Mic             | ⚠️    | <!-- See issue #24... -->                                    |
-| SIM / Mobile Data / Voice | ❔     | <!-- Untested... -->                                         |
-| Bluetooth                 | ✅    | <!-- If you enable... -->                                    |
+| Camera                    | ✅    | Fully working!                                 |
+| Speaker / Mic             | ✅    | Fully working!                                 |
+| SIM / Mobile Data / Voice | ✅    | Fully working!                                 |
+| Bluetooth                 | ✅    | Fully working!                                 |
+| VoLTE / VoWiFi / WiFi     | ✅    | Fully working!                                 |
+| Literally Everything.      | ✅    | Fully working!                                 |
 
 <!-- 
 It's best to include as many components as you can, especially device-specific features like flip-cameras, fans, folding, etc. 
@@ -58,13 +65,8 @@ Common components may include: Camera, SIM / Mobile Data / Voice, Speaker / Mic,
 People are not interested in what works, so put what doesn't work first.
 -->
 
-Tested By: username - Model-Number(region), Firmware Version @ Date tested
+Tested By: VarrowsOnTop - Tecno Camon 20-Tecno CK6n(PK), Firmware Version @ 1/24/2025
 
-## ℹ️ Additional Notes
-
-- Note 1
-- Note 2
-- Note 3
 
 <!-- Additional information that some people might find useful or non-critical issues.
 
