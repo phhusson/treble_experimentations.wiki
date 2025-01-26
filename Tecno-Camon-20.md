@@ -4,7 +4,7 @@
 # 📱 Tecno Camon 20 - Tecno CK6n
 <!-- e!-- e.g. Google Pixel 6a - bluejay.g. Google Pixel 6a - bluejay -->
 
-Quick Summary...
+Tecno camon 20 working with every GSI!
 
 <!-- 
 Important device info most people should know.
